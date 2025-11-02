@@ -79,6 +79,26 @@ nav>ul>li {
   user-select: none;
 }
 
+@media (max-width:600px) {
+  nav>ul {
+    gap: 5px 5px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #jozi {
+    margin-top: 1rem;
+    position: static;
+    height: 120px;
+    width: auto;
+  }
+
+  .header-container>h1 {
+    font-size: 20px;
+  }
+
+}
+
 nav>ul>li:hover {
   color: var(--primary);
   background: var(--accent);
@@ -198,7 +218,48 @@ nav>ul>li:hover {
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
+
   }
+
+  .coffee-image {
+    display: none;
+  }
+
+  section>h3 {
+    margin-top: 20px !important;
+  }
+
+  footer>div {
+
+    padding: 10px !important;
+
+
+  }
+
+  * {
+    list-style: none
+  }
+
+  section>h3 {
+    margin-top: 1rem;
+    font-family: "Petit Formal Script";
+    font-weight: bold;
+  }
+
+  footer>div {
+    padding: .5rem;
+  }
+
+  .group {
+    justify-content: space-between;
+
+  }
+
+  .label {
+    font-size: 12px;
+  }
+
+
 }
 
 .classy-desc {

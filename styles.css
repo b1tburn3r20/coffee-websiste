@@ -75,6 +75,14 @@ nav>ul>li {
   border: 2px solid var(--secondary);
   border-radius: var(--radius);
   font-size: 20px;
+  cursor: pointer;
+  user-select: none;
+}
+
+nav>ul>li:hover {
+  color: var(--primary);
+  background: var(--accent);
+  border-color: var(--primary);
 }
 
 .wave-line {
@@ -197,4 +205,89 @@ nav>ul>li {
   display: flex;
   width: 100%;
   gap: 50px 50px
+}
+
+.classy-desc>h2 {
+  font-family: "Petit Formal Script";
+  white-space: nowrap;
+  font-size: 24px;
+}
+
+.short-wave-line {
+  width: 10%;
+  height: 6px;
+  margin: 30px 0px;
+}
+
+.info-group.pink {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.info-group.green {
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+
+.info-group>ul>li {
+  font-size: 18px;
+  padding: 12px 0px;
+}
+
+.info-group.pink>ul {
+  width: fit-content;
+  background: rgba(222, 200, 240, .4);
+  padding: 40px;
+  border-radius: 1rem;
+}
+
+.info-group.green>ul {
+  width: fit-content;
+  background: rgba(172, 212, 144, .4);
+  padding: 40px;
+  border-radius: 1rem;
+}
+
+section>h3 {
+  margin-top: 10rem;
+  font-family: "Petit Formal Script";
+  font-weight: bold;
+}
+
+
+footer {
+  width: 100%;
+  display: flex;
+  background: var(--accent);
+
+}
+
+footer>div {
+  padding: 3rem;
+}
+
+.container>div>ul>li:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.label {
+  font-size: 20px;
+  text-decoration: underline;
+  margin-bottom: 0px;
+}
+
+.group {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+#cr {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 20px;
+  background: var(--accent);
 }

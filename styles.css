@@ -1,25 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Petit+Formal+Script&display=swap');
+
+:root {
+  --background: oklch(0.9529 0.0146 102.4597);
+  --foreground: oklch(0.4063 0.0255 40.3627);
+  --card: oklch(0.9529 0.0146 102.4597);
+  --card-foreground: oklch(0.4063 0.0255 40.3627);
+  --primary: oklch(0.6083 0.0623 44.3588);
+  --primary-foreground: oklch(1.0000 0 0);
+  --secondary: oklch(0.7473 0.0387 80.5476);
+  --secondary-foreground: oklch(1.0000 0 0);
+  --muted: oklch(0.8502 0.0389 49.0874);
+  --muted-foreground: oklch(0.5416 0.0512 37.2132);
+  --accent: oklch(0.8502 0.0389 49.0874);
+  --accent-foreground: oklch(0.4063 0.0255 40.3627);
+  --destructive: oklch(0.2225 0.0098 52.9636);
+  --destructive-foreground: oklch(1.0000 0 0);
+  --border: oklch(0.7473 0.0387 80.5476);
+  --radius: 0.5rem;
+}
+
 body {
-  background-color: rgb(255, 239, 211);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
-}
-.border {
-  border: solid;
+  margin: 0px;
+  background: var(--background);
+  font-family: "PT Sans";
   display: flex;
-  flex-direction: columns;
-}
-.list {
-  display: flex;
-  gap: 12px 12px;
-  list-style: none;
-  width: full;
-  justify-content: center;
+  flex-direction: column;
   align-items: center;
+  color: var(--foreground)
 }
-.list > li {
-  background-color: rgba(0, 0, 0, 0.1);
-  border-radius: 12px;
+
+h1 {
+  color: var(--primary);
+}
+
+ul {
+  margin: 0px;
+  padding: 0px;
+}
+
+.mug {
+  height: 30px;
+  width: 30px;
+}
+
+#jozi {
+  position: absolute;
+  height: 120px;
+  width: auto;
+  top: 30px;
+  left: 80px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 40px 40px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  gap: 24px 24px;
+}
+
+nav>ul {
+  list-style: none;
+  gap: 20px 20px;
+  display: flex;
+}
+
+nav>ul>li {
   padding: 1rem;
-  font-weight: 600;
-  cursor: pointer;
+  border: 2px solid var(--secondary);
+  border-radius: var(--radius);
+  font-size: 20px;
+}
+
+.wave-line {
+  width: 100%;
+  height: 6px;
+  margin: 30px 0px;
+}
+
+.wave-path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  color: var(--secondary);
+  vector-effect: non-scaling-stroke;
+}
+
+.coffee-showcase {
+  display: flex;
+  flex-flow: row wrap;
+  width: 100%;
+  justify-content: center;
+}
+
+.coffee-showcase>img {
+  height: 300px;
+}
+
+.coffee-showcase>img:nth-child(2) {
+  rotate: 30deg;
+}
+
+.coffee-showcase>img:nth-child(3) {
+  rotate: 60deg;
+}
+
+.classy-section>h2 {
+  font-family: "Petit Formal Script";
+  text-decoration: underline;
+}
+
+.classy-section>p {
+  font-size: 22px;
+}
+
+.classy-section {
+  margin: 0px 0px 100px 0px;
+  margin-inline: auto;
+}
+
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1536px;
+  }
+}
+
+.cofsection {
+  background: var(--accent);
+  display: flex;
+  justify-content: space-between;
+  flex-basis: auto;
+  width: 100%;
+}
+
+.coffee-image {
+  max-height: 400px;
+  flex: 1;
+}
+
+.coffee-image:nth-child(2) {
+  flex: 2
+}
+
+.coffee-image:nth-child(3) {
+  flex: 1
+}
+
+.coffee-image.flip {
+  transform: scaleX(-1);
+}
+
+@media (max-width:600px) {
+  .cofsection {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+}
+
+.classy-desc {
+  display: flex;
+  width: 100%;
+  gap: 50px 50px
 }
